@@ -1,0 +1,25 @@
+{
+  "name": "mandatory_2_server",
+  "version": "1.0.0",
+  "description": "Fullstack Auth System - Backend",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "bcryptjs": "^2.4.3",
+    "express-session": "^1.18.1",
+    "better-sqlite3": "^11.7.0",
+    "nodemailer": "^6.9.16",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
